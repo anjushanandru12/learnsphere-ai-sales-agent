@@ -1,0 +1,8 @@
+id,name,interest,channel_pref,consent
+L1,Asha,python,whatsapp,yes
+L2,Ravi,full stack,email,yes
+L3,Meena,data science,whatsapp,yes
+L4,Kiran,machine learning,whatsapp,yes
+L5,Dev,python,sms,yes
+L6,Sana,data science,whatsapp,yes
+L7,Tom,web,email,no

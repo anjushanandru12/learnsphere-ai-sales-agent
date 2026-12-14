@@ -1,0 +1,1 @@
+Generated daily reports are available for download from the app.\n

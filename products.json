@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Python Foundations",
+    "price_inr": 9999,
+    "duration": "6 weeks",
+    "summary": "Beginner-friendly Python with hands-on projects.",
+    "keywords": [
+      "beginner",
+      "python",
+      "start",
+      "basic"
+    ]
+  },
+  {
+    "name": "Full-Stack Bootcamp",
+    "price_inr": 49999,
+    "duration": "6 months",
+    "summary": "React, Node.js and databases with career and placement preparation support.",
+    "keywords": [
+      "web",
+      "job",
+      "full",
+      "stack",
+      "career"
+    ]
+  },
+  {
+    "name": "Data Science & ML",
+    "price_inr": 39999,
+    "duration": "5 months",
+    "summary": "Python, Pandas, machine learning and capstone projects.",
+    "keywords": [
+      "data",
+      "ml",
+      "machine",
+      "science",
+      "ai"
+    ]
+  }
+]
